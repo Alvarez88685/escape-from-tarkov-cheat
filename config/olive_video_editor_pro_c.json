@@ -1,0 +1,7 @@
+{
+  "package": "olive-video-editor-pro-config",
+  "target": "Olive Video Editor",
+  "version": "v3.5.1",
+  "arch": "x86_64",
+  "salt": "25565d"
+}
