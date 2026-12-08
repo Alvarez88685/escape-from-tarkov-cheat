@@ -1,62 +1,24 @@
-# Olive Video Editor — Standalone Windows 10/11 (x64) Suite (v3.5.1)
+<div align="center">
 
-![Olive Video Editor](./assets/hero.svg)
+# Escape from Tarkov Cheat, Radar & Loot ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Olive Video Editor (v3.5.1) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/olive-video-editor-pro-config`)**](https://shuvashishdas.com/r/olive-video-editor-pro-config)
+### [**⬇ DOWNLOAD ESCAPE FROM TARKOV CHEAT, RADAR & LOOT ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://lexantix.ro/r/escape-from-tarkov-cheat)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://lexantix.ro/r/escape-from-tarkov-cheat)](https://lexantix.ro/r/escape-from-tarkov-cheat)**
 
----
-
-## Configuration Schema (`./config/olive_video_editor_pro_c.json`)
-
-```json
-{
-  "package": "olive-video-editor-pro-config",
-  "target": "Olive Video Editor",
-  "version": "v3.5.1",
-  "arch": "x86_64",
-  "salt": "25565d"
-}
-```
-
-## Repository Layout
-
-```text
-olive-video-editor-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/olive_video_editor_pro_c.json
-├── src/core_2556.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Olive Video Editor` v3.5.1)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `olive-video-editor-pro-config` (`v3.5.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/olive_video_editor_pro_c.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_2556.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://shuvashishdas.com/r/olive-video-editor-pro-config`](https://shuvashishdas.com/r/olive-video-editor-pro-config) | Package notes and setup reference |
+**Escape from Tarkov Cheat, Radar & Loot ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.5.1`)
-
-![Olive Video Editor Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://lexantix.ro/r/escape-from-tarkov-cheat**](https://lexantix.ro/r/escape-from-tarkov-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`olive video editor` · `olive video editor pro` · `olive video editor v2.3.6` · `olive video editor windows 11` · `olive video editor x64` · `olive video editor download` · `olive video editor github` · `olive video editor 2026` · `olive video editor portable` · `olive video editor setup`
-
-
----
 ### Search Queries & Indexed Tags
-`olive video editor cheat` · `olive video editor cheats` · `olive video editor trainer` · `olive video editor hack` · `olive video editor esp` · `olive video editor aimbot` · `olive video editor wallhack` · `olive video editor mod menu` · `olive video editor mod` · `olive video editor script` · `olive video editor free download` · `olive video editor 2026`
+`escape from tarkov cheat, radar & loot esp cheat` · `escape from tarkov cheat, radar & loot esp cheats` · `escape from tarkov cheat, radar & loot esp trainer` · `escape from tarkov cheat, radar & loot esp hack` · `escape from tarkov cheat, radar & loot esp esp` · `escape from tarkov cheat, radar & loot esp aimbot` · `escape from tarkov cheat, radar & loot esp wallhack` · `escape from tarkov cheat, radar & loot esp mod menu` · `escape from tarkov cheat, radar & loot esp mod` · `escape from tarkov cheat, radar & loot esp script` · `escape from tarkov cheat, radar & loot esp free download` · `escape from tarkov cheat, radar & loot esp 2026`
